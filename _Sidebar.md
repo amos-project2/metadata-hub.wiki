@@ -1,3 +1,5 @@
+[**Home**](https://github.com/amos-project2/metadata-hub/wiki)
+
 [**About**](https://github.com/amos-project2/metadata-hub/wiki/About)
 
 [**Architecture**](https://github.com/amos-project2/metadata-hub/wiki/Architecture)
