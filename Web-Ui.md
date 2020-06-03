@@ -4,7 +4,7 @@ Here you can use a special form to ask for the file-data. You can use there adva
 
 **The following Inputs are possible:**
 
-//TODO screenshot
+[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/webui-form-example.png)](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/webui-form-example.png)
 
 * **Query-Name:** _A name for the query, to find this executed query later easier_
 * **Owner:** _A name of the owner, which is saved along the name, to see who executed the query_
