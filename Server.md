@@ -57,7 +57,7 @@ Most metadata will be in the field "metadata", which is a list of "Metadatum" Ob
 
 "Metadatum" is the object type that represents one metadatum of a file.
 #### searchForFileMetadata()
-[![Ooops, there should be an image :(](https://github.com/amos-project2/metadata-hub/blob/develop/documentation/images/server/searchForMetadata().PNG?raw=true)](https://github.com/amos-project2/metadata-hub/blob/develop/documentation/images/server/searchForMetadata().PNG?raw=true)
+[![Ooops, there should be an image :(](https://github.com/amos-project2/metadata-hub/blob/develop/documentation/images/server/searchForMetadata\(\).PNG?raw=true)](https://github.com/amos-project2/metadata-hub/blob/develop/documentation/images/server/searchForMetadata\(\).PNG?raw=true)
 
 "searchForFileMetadata()" is our only GraphQL query and it offers a lot of options to specify which file metadata we want to have returned.
 ```
