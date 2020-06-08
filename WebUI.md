@@ -58,7 +58,7 @@ More informations about GraphQl and GraphiQL you can find in the [server-section
 # Impressions  
   
   
-** [A short video as overview over the webui](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/gifs/webui/complete-overview.gif) **  
+**[A short video as overview over the webui](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/gifs/webui/complete-overview.gif)**  
   
   
   
