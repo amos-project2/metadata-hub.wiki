@@ -131,7 +131,7 @@ This tables stores information about scheduled (periodically) TreeWalk exeuction
 
 #### file_categories
 
-File Type Categories, which can be created in the WebUI and are used for grouping together multiple file types.
+This table stores File Type Categories, which can be created in the WebUI and are used for grouping together multiple file types.
 They can be used in the Query Editor to select multiple file types at once.
 
 | **column**  | **type**  | **description**  |
