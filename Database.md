@@ -76,9 +76,9 @@ This table stores information about files and their metadata collected by differ
 | access_time | timestamp with time zone | last time the file was accessed |
 | modification_time | timestamp with time zone | last time the file was modified |
 | file_hash | text | sha256-hash of the file |
-| deleted | boolean | flag if the file was deleted since the last crawl |
+| deleted | boolean | flag signaling, if the file was deleted since the last crawl |
 | deleted_time | timestamp with time zone | time when the file was found to be deleted |
-| in_metadata | boolean | flag if the file's metadata information was already added to the metadata table |
+| in_metadata | boolean | flag signaling, if the file's metadata information was already added to the metadata table |
 
 #### intervals
 
