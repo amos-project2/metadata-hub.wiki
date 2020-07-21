@@ -1,6 +1,6 @@
 ## MdH-WebUI/Query-Server
-This component uses [GraphQL-Java](https://graphql-java.com) to query the postgreSQL database for file metadata information.
-User can directly interact with the API or use the Web User Interface to retrieve metadata information.
+This server is written in Java and offers multiple functionalities. It hosts the WebUI, offers a GraphQL API and other functionalities supporting the WebUI. This component uses [GraphQL-Java](https://graphql-java.com) to query the postgreSQL database for file metadata information.
+Users can directly interact with the API, use a GraphiQL console, or use the Web User Interface to retrieve metadata information.
 
 ## Application Programming Interface
 The GraphQL queries are sent to the http-server using the http POST method.
@@ -10,6 +10,8 @@ The default Port is 8080, and the default URI is localhost, and the path to the 
 Using all that information we can now send GraphQL-queries to the server.
 When the server is running a GraphiQL test console can be found here: http://localhost:8080/testconsole/
 In the console we find information about the querys syntax and what it will retrieve.
+GraphiQL offers Syntax highlighting and autcompletion and a documenation of our GraphQL Schema. 
+
 For the next two queries we will use the GraphiQL console to demonstrate GraphQL.
 * A very simple GraphQL query looks like this:
 [![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/f137a84ebb7c7d10349c14ef065435de22ca475d/documentation/images/server/simple_graphQL.JPG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/f137a84ebb7c7d10349c14ef065435de22ca475d/documentation/images/server/simple_graphQL.JPG)
