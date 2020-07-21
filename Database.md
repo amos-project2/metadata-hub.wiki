@@ -59,6 +59,26 @@ completion of the exeution.
 | finished_time | timestamp with time zone | end of the execution |
 | update_time | timestamp with time zone | timestamp when the corresponding was updated the last time |
 
+#### files
+
+This table stores information about files and their metadata collected by different crawls.
+
+| **column**  | **type**  | **description**  |
+|---|---|---|
+| id | bigint | unique identifier of the file |
+| crawl_id | bigint | unique identifier of the execution |
+| dir_path | text | the directory path to the file without it's name |
+| name | text | file name  |
+| type | text | file type  |
+| size | bigint | file size in bytes  |
+| metadata | jsonb | this file's metadata attributes and their values |
+| creation_time| timestamp with time zone | creation time of the file |
+| access_time | timestamp with time zone | last time the file was accessed |
+| modification_time | timestamp with time zone | last time the file was modified |
+| file_hash | text | sha256-hash of the file |
+| deleted | boolean | flag if the file was deleted since the last crawl |
+| deleted_time | timestamp with time zone | time when the file was found to be deleted |
+| in_metadata | boolean | flag if the file's metadata information was already added to the metadata table |
 
 #### intervals
 
