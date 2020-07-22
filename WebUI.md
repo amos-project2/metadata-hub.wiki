@@ -8,7 +8,7 @@ The Query Editor is an easy to use interface to create GraphQL queries, which ca
 [**Video on how to use the Query Editor**](https://github.com/amos-project2/metadata-hub/raw/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/videos/UI-1-QueryEditor.mp4)
 
 ## Query Store
-The Query Store is used for saving and restoring queries. 
+The Query Store is used for saving and restoring queries in the Query Editor.
 [![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/QueryStore.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/QueryStore.PNG)
 
 [**Video on how to use the Query Store**](https://github.com/amos-project2/metadata-hub/raw/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/videos/UI-2-QueryStore.mp4)
