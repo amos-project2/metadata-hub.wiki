@@ -18,7 +18,8 @@ Now we will take a closer look at the GraphQL Schema which defines the syntax of
 Only the most important information is displayed here.
 The exact schema can be found in /metadata-hub/server/src/main/resources/schema.graphqls and the GraphiQL console also visually presents the schema and it's documentation.
 
-[GraphiQL](https://raw.githubusercontent.com/amos-project2/metadata-hub/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphQLUI.PNG)
+[[GraphiQL](https://github.com/amos-project2/metadata-hub/blob/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphQLUI.PNG?raw=true)](https://raw.githubusercontent.com/amos-project2/metadata-hub/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphQLUI.PNG)
+
 [Video using GraphiQL in the WebUI](https://github.com/amos-project2/metadata-hub/raw/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphiQL-Console.mp4)
 
 #### Query: searchForFileMetadata
