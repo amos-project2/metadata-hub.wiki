@@ -9,8 +9,8 @@ The default Port is 8080, and the default URI is localhost, and the path to the 
 
 Using all that information we can now send GraphQL-queries to the server.
 When the server is running a GraphiQL test console can be found here: http://localhost:8080/testconsole/
-In the console we find information about the querys syntax and what it will retrieve.
-GraphiQL offers Syntax highlighting and autcompletion and a documenation of our GraphQL Schema. 
+In the console we find information about the query's syntax and what it will retrieve.
+GraphiQL offers Syntax highlighting and autocompletion and a documentation of our GraphQL Schema.
 
 ### GraphQL Schema
 
@@ -29,12 +29,11 @@ The exact schema can be found in /metadata-hub/server/src/main/resources/schema.
 "ResultSet" is the Object Type "searchForFileMetadata" returns. "ResultSet" includes information about all the file metadata, occurred errors and what kind of range of the total query it returned.
 
 #### Object Type: File
-The Object Type "File" is used for returning information about file metadata. "ResultSet" has a field called "files" which is of the Type File, this is where the file metadata is returned. Most metadata information is stored in it's own field "metadata".
+The Object Type "File" is used for returning information about file metadata. "ResultSet" has a field called "files" which is of the Type File, this is where the file metadata is returned. Most metadata information is stored in its own field "metadata".
 
 ## Web User Interface
 The server also hosts the WebUI, which offers an easier to use interface for users to send queries but also offers the admin access to the crawler
-More information about the WebUI can be found on it's own documentation page.
+More information about the WebUI can be found on its own documentation page.
 
 ## Supporting Services for the WebUI
-The server also offers services to the WebUI that simplify the query construction. It offers the WebUI file type and metadata attribute information for autocompletion, information about the metadata attribute's datatype, downloading the result set as a json file, storing queries and managing File Type Categories, which group different file types together. More information about the WebUI can be found on it's own documentation page.
-
+The server also offers services to the WebUI that simplify the query construction. It offers the WebUI file type and metadata attribute information for autocompletion, information about the metadata attribute's datatype, downloading the result set as a json file, storing queries and managing File Type Categories, which group different file types together. More information about the WebUI can be found on its own documentation page.
