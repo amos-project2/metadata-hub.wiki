@@ -7,22 +7,17 @@ The Query Editor is an easy to use interface to create GraphQL queries, which ca
 
 [**Video on how to use the Query Editor**](https://github.com/amos-project2/metadata-hub/raw/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/videos/UI-1-QueryEditor.mp4)
 
+## Query Store
+The Query Store is used for saving and restoring queries. 
+[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/QueryStore.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/QueryStore.PNG)
+
+[**Video on how to use the Query Store**](https://github.com/amos-project2/metadata-hub/raw/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/videos/UI-2-QueryStore.mp4)
 
 ## Hash Query
-Here you can enter a _file-hash_. If it is in the database, you get all information about that file. You get all meta-data. Also you get some information about the _path_ and the _crawl_, which scanned the file.
+The Hash Query is only used to check if a file is already in the database. It looks for the sha256-hash of the file in the database, the hash can be manually typed or calculated from a file on disk. 
 
-## GraphQL-Query
-Here you can enter _GraphQL-code_ and execute it. The result is in json.
-
-# GraphiQL
 ## GraphiQL-Console
-Here you can use the _GraphiQL-Console_. It's a editor, where you can enter your GraphQL-code. Its highlighted.
-More options you have there:
-* **Get more informations about our used GraphQL-Endpoint in the Docu**. (You have to click to the Docu-Button)
-* **You can re-exeucute old queries. They are cached locally on your computer.**
-* **Prettify your entered GraphQL-code.**
-* **Execute the GraphQL-code and get the result as json.**
-
-More information about GraphQL and GraphiQL you can find in the [server-section](https://github.com/amos-project2/metadata-hub/wiki/Server).
+The GraphiQL Console is integrated into the WebUI, it offers syntax highlighting, corrections and autocomplete for GraphQL queries depending on the GraphQL Schema. The GraphQL Schema documentation can also be looked at using the console. 
+More information about GraphQL and GraphiQL can be found in the [server-section](https://github.com/amos-project2/metadata-hub/wiki/Server).
 
 # Impressions  
