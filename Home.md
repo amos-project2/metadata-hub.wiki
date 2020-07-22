@@ -15,6 +15,4 @@
 
 [**Installation**](https://github.com/amos-project2/metadata-hub/wiki/Installation)
 
-[**Usage**](https://github.com/amos-project2/metadata-hub/wiki/Usage)
-
 [**FAQ**](https://github.com/amos-project2/metadata-hub/wiki/FAQ)
