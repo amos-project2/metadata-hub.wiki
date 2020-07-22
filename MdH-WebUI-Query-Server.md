@@ -20,7 +20,7 @@ The exact schema can be found in /metadata-hub/server/src/main/resources/schema.
 
 [![GraphiQL]({https://raw.githubusercontent.com/amos-project2/metadata-hub/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphQLUI.PNG})]({https://github.com/amos-project2/metadata-hub/blob/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphiQL-Console.mp4} "GraphQL Video")
 
-[GraphiQL video](https://github.com/amos-project2/metadata-hub/blob/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphiQL-Console.mp4)
+[GraphiQL video](https://github.com/amos-project2/metadata-hub/raw/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphiQL-Console.mp4)
 
 #### Query: searchForFileMetadata
 "searchForFileMetadata" is the only Query of our Schema. It uses a multitude of arguments to filter out the returned file metadata, additionally it can sort the returned files and only return parts of the result set. This makes it possible to query for the whole set of file metadata in multiple queries.
