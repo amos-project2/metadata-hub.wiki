@@ -32,6 +32,9 @@ The exact schema can be found in /metadata-hub/server/src/main/resources/schema.
 The Object Type "File" is used for returning information about file metadata. "ResultSet" has a field called "files" which is of the Type File, this is where the file metadata is returned. Most metadata information is stored in it's own field "metadata".
 
 ## Web User Interface
-Using the Web UI a User can send queries in GraphQL syntax, but it also provides a form query, where different search options
-can be used without knowing GraphQL syntax. More information about the Web UI can be found in its own documentation page.
+The server also hosts the WebUI, which offers an easier to use interface for users to send queries but also offers the admin access to the crawler
+More information about the WebUI can be found on it's own documentation page.
+
+## Supporting Services for the WebUI
+The server also offers services to the WebUI that simplify the query construction. It offers the WebUI file type and metadata attribute information for autocompletion, information about the metadata attribute's datatype, downloading the result set as a json file, storing queries and managing File Type Categories, which group different file types together. More information about the WebUI can be found on it's own documentation page.
 
