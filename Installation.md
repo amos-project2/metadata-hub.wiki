@@ -4,6 +4,9 @@ It is important to mention that this is **no** application that should be used
 in a production environment because of predefined user/password settings that
 cannot be changed.
 
+[Video on how to install the software](https://raw.githubusercontent.com/amos-project2/metadata-hub/42d860fbdd9d52669e4bcedc3ede43891bea6efb/documentation/videos/Installation.mp4)
+
+
 ## Requirements
 
 The application is published as a Docker image.
