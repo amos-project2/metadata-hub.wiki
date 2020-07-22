@@ -1,9 +1,7 @@
-## Form-Query
-Here you can use a special form to ask for the file-data. You can use there advanced filters and limit the json-output to metadata which you are interested in. 
+The WebUI has two main parts, one is the constructing and sending of GraphQL-queries to the server, the other one is starting, stopping or scheduling the crawler.
 
-**The following Inputs are possible:**
-
-[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/webui-form-example.png)](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/webui-form-example.png)
+## Query Editor
+[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/b237ab6498a66a351661d51d6050045d9798c4c6/documentation/images/webui/QueryEditor.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/b237ab6498a66a351661d51d6050045d9798c4c6/documentation/images/webui/QueryEditor.PNG)
 
 * **Query-Name:** _A name for the query, to find this executed query later easier_
 * **Owner:** _A name of the owner, which is saved along the name, to see who executed the query_
