@@ -28,7 +28,7 @@ The GraphiQL Console is integrated into the WebUI, it offers syntax highlighting
 More information about GraphQL and GraphiQL can be found in the [server-section](https://github.com/amos-project2/metadata-hub/wiki/Server).
 
 ## TreeWalk Controller
-The Controller is used for controlling the TreeWalk and its executions. 
+The TreeWalk Controller is used for controlling the TreeWalk and its executions. 
 [![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/CrawlerController.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/CrawlerController.PNG)
 
 [Video on how to configure a TreeWalk execution.](https://raw.githubusercontent.com/amos-project2/metadata-hub/42d860fbdd9d52669e4bcedc3ede43891bea6efb/documentation/videos/TW-1-Konfiguration.mp4)
