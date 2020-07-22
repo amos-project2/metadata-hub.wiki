@@ -33,7 +33,18 @@ The TreeWalk Controller is used for controlling the TreeWalk and its executions.
 
 [Video on how to configure a TreeWalk execution.](https://raw.githubusercontent.com/amos-project2/metadata-hub/42d860fbdd9d52669e4bcedc3ede43891bea6efb/documentation/videos/TW-1-Konfiguration.mp4)
 
-
 [Videon on how to control the TreeWalk](https://raw.githubusercontent.com/amos-project2/metadata-hub/42d860fbdd9d52669e4bcedc3ede43891bea6efb/documentation/videos/TW-2-Ausfuehrung.mp4)
 
+## TreeWalk Scheduler
+The TreeWalk Scheduler is used for getting an overview about scheduled TreeWalk executions and removing them from the schedule.
+[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/Schedule.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/Schedule.PNG)
+
+## TreeWalk Intervals
+Intervals are used to create intervals, which can change the maximum resource consumption of the crawler during certain time intervals in a week.
+[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/Intervals.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/images/webui/Intervals.PNG)
+
+[Video on how to configure an interval](https://raw.githubusercontent.com/amos-project2/metadata-hub/42d860fbdd9d52669e4bcedc3ede43891bea6efb/documentation/videos/TW-3-Interval.mp4)
+
+
+[Video showing the effect of active time intervals on the executions of the TreeWalk](https://raw.githubusercontent.com/amos-project2/metadata-hub/42d860fbdd9d52669e4bcedc3ede43891bea6efb/documentation/videos/TW-4-IntervalAktiv.mp4)
 
