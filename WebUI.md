@@ -1,40 +1,8 @@
 The WebUI has two main parts, one is the constructing and sending of GraphQL-queries to the server, the other one is starting, stopping or scheduling the crawler.
 
 ## Query Editor
+The Query Editor is an easy to use interface to create GraphQL queries, which can be send to the server to retrieve file metadata. The Query Editor uses filters to reduce the result set of the returned file metadata. 
 [![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/b237ab6498a66a351661d51d6050045d9798c4c6/documentation/images/webui/QueryEditor.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/b237ab6498a66a351661d51d6050045d9798c4c6/documentation/images/webui/QueryEditor.PNG)
-
-* **Query-Name:** _A name for the query, to find this executed query later easier_
-* **Owner:** _A name of the owner, which is saved along the name, to see who executed the query_
-
-_The following fields are for limiting the ResultSet related to different DateTimes, the files have_
-* **Start-DateTime (File created)**
-* **End-DateTime (File created)**
-* **Start-DateTime (File modified)**
-* **End-DateTime (File modified)**
-
-* **Limit:** _The result contains at maximum limit entries. No input means all entries._
-
-**Filter (List):**
-
-* **Filter-Function:** _The filter function which take place_
- * **Pattern included:** _The attribute-value must contain the value_
- * **Pattern excluded:** _The attribute-value may not contain the value_
- * **Equal:** _The attribute-value must be exactly the value_
- * **Exists (Attribute):** _The attribute has to exist._
- * **Greater Than:** _The attribute-value must be greater than value_
- * **Lower Than:** _The attribute-value must be lower than value_
-
-[See an Example from the filter](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/gifs/webui/filter-webui.gif)
-
-**Which Attributes (List):**
-
-* **Attribute:** _Here you can insert the Name of an attribute_
-
-[See an Example from the attribute-selection](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/gifs/webui/which-attributes.gif)
-
-
-If you press the send-button the form-data are converted to a _GraphQL-Query_ in the background. It is sent and you get the result as json. You also can introspect the _GraphQL-Query_, send the query to the _GraphiQL-Console_ for better formatting and changing the query with the help of the _GraphiQL-Console_. You also have the possibility to clear the whole form.
-
 
 ## Hash Query
 Here you can enter a _file-hash_. If it is in the database, you get all information about that file. You get all meta-data. Also you get some information about the _path_ and the _crawl_, which scanned the file.
@@ -54,15 +22,3 @@ More options you have there:
 More information about GraphQL and GraphiQL you can find in the [server-section](https://github.com/amos-project2/metadata-hub/wiki/Server).
 
 # Impressions  
-  
-  
-**[A short video as overview over the webui](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/gifs/webui/complete-overview.gif)**  
-  
-  
-  
-**Two pictures about using special metadata attributes in the filter and selection area**
-
-[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/specialAttributes.png)](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/specialAttributes.png)
-
-[![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/specialAttributesResult.png)](https://raw.githubusercontent.com/amos-project2/metadata-hub/develop/documentation/images/webui/specialAttributesResult.png)
-
