@@ -5,7 +5,7 @@ The Query Editor is an easy to use interface to create GraphQL queries, which ca
 
 [![Ooops, there should be an image :(](https://raw.githubusercontent.com/amos-project2/metadata-hub/b237ab6498a66a351661d51d6050045d9798c4c6/documentation/images/webui/QueryEditor.PNG)](https://raw.githubusercontent.com/amos-project2/metadata-hub/b237ab6498a66a351661d51d6050045d9798c4c6/documentation/images/webui/QueryEditor.PNG)
 
-[**Usage of the Query Editor**](https://github.com/amos-project2/metadata-hub/raw/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/videos/UI-1-QueryEditor.mp4)
+[**Video on how to use the Query Editor**](https://github.com/amos-project2/metadata-hub/raw/a0dce8044903ed1a7bcf8a977c84a38844a118a4/documentation/videos/UI-1-QueryEditor.mp4)
 
 
 ## Hash Query
