@@ -17,7 +17,7 @@ GraphiQL offers Syntax highlighting and autcompletion and a documenation of our 
 Now we will take a closer look at the GraphQL Schema which defines the syntax of our query.
 Only the most important information is displayed here.
 The exact schema can be found in /metadata-hub/server/src/main/resources/schema.graphqls and the GraphiQL console also visually presents the schema and it's documentation.
-[![Alternate Text]({image-url})]({video-url} "GraphQL Video")
+[![GraphiQL]({https://raw.githubusercontent.com/amos-project2/metadata-hub/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphQLUI.PNG})]({https://github.com/amos-project2/metadata-hub/blob/bfb27bfef101ffa80b34d802f96053b487ff68d8/documentation/images/server/GraphiQL-Console.mp4} "GraphQL Video")
 
 #### Query: searchForFileMetadata
 "searchForFileMetadata" is the only Query of our Schema. It uses a multitude of arguments to filter out the returned file metadata, additionally it can sort the returned files and only return parts of the result set. This makes it possible to query for the whole set of file metadata in multiple queries.
